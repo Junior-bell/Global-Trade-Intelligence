@@ -147,4 +147,4 @@ Flyway migrations live in `backend/src/main/resources/db/migration/`:
 4. Build the streaming Comtrade parser for full-dataset ingestion.
 5. Implement dashboard and intelligence-layer features.
 
-For the full design decisions, policy definitions, fixture evidence, and test plan, see [PHASE3_DESIGN_README.md](PHASE3_DESIGN_README.md).
+
