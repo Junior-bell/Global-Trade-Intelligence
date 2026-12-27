@@ -128,7 +128,7 @@ The integration tests use embedded PostgreSQL and do not require Docker.
 - exact `rawJson` row capture from the original response, including Unicode and escape-sequence fidelity;
 - byte-offset/character-offset safety and fixture-backed tests.
 
-The existing whole-response parser is suitable for previews and tests. Full-dataset ingestion will require a separate streaming API; detailed scalability measurements and design notes are in [PHASE3_DESIGN_README.md](PHASE3_DESIGN_README.md).
+The existing whole-response parser is suitable for previews and tests. Full-dataset ingestion will require a separate streaming API; 
 
 ## Database
 
