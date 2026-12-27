@@ -1,0 +1,35 @@
+server:
+  port: ${SERVER_PORT:8080}
+spring:
+  application:
+    name: gtie
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/gtie}
+    username: ${DB_USER:gtie}
+    password: ${DB_PASSWORD:gtie}
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    schemas: public
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: none
+  servlet:
+    multipart:
+      max-file-size: 25MB
+      max-request-size: 30MB
+  jackson:
+    default-property-inclusion: non_null
+gtie:
+  storage-dir: ${GTIE_STORAGE_DIR:./data/raw}
+  methodology-version: v0.1.0
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+logging:
+  level:
+    root: INFO
+    org.flywaydb: INFO
